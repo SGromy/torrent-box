@@ -57,7 +57,11 @@ Toutes les captures utilisent des données de démonstration : scènes `TORRENT_
 
 ## Démarrage rapide
 
-### Windows
+### Télécharger
+
+La page [Releases](https://github.com/SGromy/torrent-box/releases/latest) fournit `TorrentBox.exe` (Windows 10/11 x64, sans installation), l'archive `TorrentBox-Windows.zip` avec la documentation, et `TorrentBox-Remote.apk` (Android 8 ou supérieur). Les empreintes SHA-256 sont dans les notes de chaque version. Windows SmartScreen peut demander une confirmation au premier lancement : l'exécutable n'est pas signé par un certificat commercial.
+
+### Compiler sous Windows
 
 Prérequis : [rustup](https://rustup.rs) et les outils C++ MSVC de Visual Studio Build Tools avec le SDK Windows. `rust-toolchain.toml` sélectionne Rust 1.90.0 pour ce projet uniquement.
 
@@ -79,7 +83,7 @@ Le premier build compile aussi les bibliothèques graphiques et TLS et prend plu
 
 Le détail de chaque écran, du mode arrière-plan, du partage et de la compatibilité des box est dans [docs/GUIDE.md](docs/GUIDE.md).
 
-### Android
+### Compiler la télécommande Android
 
 Projet Kotlin / Jetpack Compose dans `android/` (SDK 35, Java 17+, Gradle 8.11). `./scripts/build-android.ps1` construit l'APK release signé avec une clé créée hors dépôt. Installer l'APK, ouvrir Torrent Box sur le PC : la télécommande trouve le PC sur le Wi-Fi sans QR code ni validation. [Installation, dépannage et compilation](docs/ANDROID.md).
 

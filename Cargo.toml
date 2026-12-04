@@ -1,6 +1,6 @@
 [package]
 name = "torrent-box"
-version = "0.1.0"
+version = "1.3.0"
 edition = "2024"
 rust-version = "1.90"
 description = "Client BitTorrent simple avec lecture sur un lecteur UPnP/DLNA"
