@@ -1,0 +1,8 @@
+/target/
+/dist/
+*.log
+/logs/
+/.remote-fixture/
+/.remote-fixture-process
+# Projet séparé (copie de BiglyBT, scripts Python), non compilé avec Torrent Box.
+/PeerID/
